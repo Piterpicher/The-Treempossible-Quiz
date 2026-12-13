@@ -1,7 +1,7 @@
 let modInfo = {
 	name: "The Treempossible Quiz",
 	author: "Piterpicher",
-	pointsName: "points",
+	pointsName: "part",
 	modFiles: ["layers.js", "tree.js"],
 
 	discordName: "",
