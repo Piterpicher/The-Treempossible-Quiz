@@ -32,6 +32,42 @@ addLayer("q", {
   				Three \\correct
   				Four
   			break;
+			case 2:
+  				Hyperlink
+  				Airplane
+  				Business \\correct
+  				Family
+  			break;
+			case 3:
+  				Outback
+  				Anywhere but here
+  				Some kind of weird space
+  				Nowhere, because it's a lie
+  			break;
+			case 4:
+  				One
+  				Two
+  				Three \\correct
+  				Four
+  			break;
+			case 5:
+  				One
+  				Two
+  				Three \\correct
+  				Four
+  			break;
+			case 6:
+  				One
+  				Two
+  				Three \\correct
+  				Four
+  			break;
+			case 7:
+  				One
+  				Two
+  				Three \\correct
+  				Four
+  			break;
             default:
                 Welcome to the Treempossible Quiz! This is a full quiz game made in The Modding Tree. A pile of painful questions, all meant to test your knowledge, problem-solving, patience, and maybe other skills.
                 How to play: The basis of gameplay is simple. Click the answer you think is correct. If it's correct, you move on the next question. If it's wrong, you lose 1 life. Lose all 5 lives you start with, the game is over and you have to play again from the beginning. Note that some questions have very strange logic, obscure trivia, random elements, or may require thinking outside the box. Some of them aren't even really questions, but the name is kept for formality's sake. Just keep your mind sharp and you should be fine.
