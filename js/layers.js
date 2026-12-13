@@ -31,7 +31,7 @@ addLayer("q", {
 	        Extra question mechanics: Some questions use an in-game keyboard. This means that mobile users should theoretically be able to play as well. Also, quite a few questions (especially later ones) have a timer that counts down and once it hits 0, it's game over regardless of lives!
 	        Power-ups: Two power-ups can be found in the questions. Infinity is able to skip an entire question, while Eternity stops the timer of a single question (yes, this is one game where Infinity is more powerful than Eternity). Since they're limited, I suggest leaving them for those specific questions you really aren't able to deal with normally.
 	        Prizes: TMT games aren't really known for their fancy end screens, are they? However, after you finish the last question, you will receive a grade based on your overall quiz performance. If you post a screenshot of your completion on my Discord server, you'll receive a special role that shows you've won. Also, if you manage to beat this quiz with the perfect grade and send a screenshot of that, you'll additionally receive an extra special role for completionists (the regular victor role is attainable regardless of grade). I really suggest keeping your results to my server, since galaxy.click does not like liveblogging in the comments.
-	        LET'S GO!</br>
+	        LET'S GO!</p>
 		}
         1: {
 		
