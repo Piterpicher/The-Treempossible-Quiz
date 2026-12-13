@@ -8,8 +8,8 @@ addLayer("q", {
     }},
     color: "#4BDC13",
     requires: new Decimal(0), // Can be a function that takes requirement increases into account
-    resource: "questions", // Name of prestige currency
-    baseResource: "part", // Name of resource prestige is based on
+    resource: "lives", // Name of prestige currency
+    baseResource: "questions", // Name of resource prestige is based on
     baseAmount() {return player.part}, // Get the current amount of baseResource
     type: "normal", // normal: cost to gain currency depends on amount gained. static: cost depends on how much you already have
     exponent: 0.5, // Prestige currency exponent
@@ -24,7 +24,7 @@ addLayer("q", {
     hotkeys: [
         {key: "q", description: "Q: Start this quiz!", onPress(){if (canReset(this.layer)) doReset(this.layer)}},
     ],
-	quizzing: {
+	clickables: {
 		switch (questions) {
   			case 1:
   				One
@@ -51,10 +51,133 @@ addLayer("q", {
   				Four
   			break;
 			case 5:
-  				One
-  				Two
-  				Three \\correct
-  				Four
+  				Click the odd one out.
+  				upgrades: {
+  					11: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+			        12: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					13: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					14: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					15: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					21: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					22: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					23: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					24: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					25: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},31: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					32: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					33: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					34: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					35: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					41: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					42: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					43: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					44: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					45: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					51: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					52: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					53: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					54: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+					55: {
+						title: "Click me!"
+				    	description: "Double your point gain.",
+						cost: new Decimal(0),
+					},
+                },
   			break;
 			case 6:
   				One
